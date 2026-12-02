@@ -3,12 +3,18 @@
   "name": "pldebugger",
   "upstream": {
     "repository": "EnterpriseDB/pldebugger",
-    "ref": "v1.10",
-    "version": "1.10",
-    "commit": "1dd9a9abfc65e6e905f61ff2731f871500f9b82a"
+    "ref": "v1.11",
+    "version": "1.11",
+    "commit": "03e01d79e2e96972f543a3209f75ee5aca66957e"
   },
   "postgresql": {
-    "majors": [15, 16, 17, 18, 19]
+    "majors": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
   },
   "windows": {
     "architecture": "x64"
